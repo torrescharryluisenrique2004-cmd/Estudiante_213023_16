@@ -1,0 +1,28 @@
+01 Cliente válido | OK | Cliente C1: Ana Pérez
+02 Correo inválido | ERROR CONTROLADO | DatosInvalidos: Correo: formato inválido.
+03 Datos faltantes | ERROR CONTROLADO | DatosInvalidos: Identificador: se requiere texto no vacío.
+04 Cliente duplicado | ERROR CONTROLADO | OperacionNoPermitida: Identificador duplicado: C1.
+05 Sala válida | OK | Sala S1: Sala A, 10 personas
+06 Equipo válido | OK | Equipo E1: Portátil, tipo Computación
+07 Asesoría válida | OK | Asesoría A1: Soporte, Python
+08 Tarifa negativa | ERROR CONTROLADO | DatosInvalidos: Tarifa: valor inválido (-1).
+09 Capacidad inválida | ERROR CONTROLADO | DatosInvalidos: La capacidad debe ser un entero positivo.
+10 Reserva válida | OK | Reserva R1: cliente C1, servicio S1, PENDIENTE
+11 Confirmación | OK | None
+12 Segunda pendiente | OK | Reserva R2: cliente C1, servicio S1, PENDIENTE
+13 Recurso ocupado | ERROR CONTROLADO | ServicioNoDisponible: Servicio S1 no disponible.
+14 Impuesto inválido | ERROR CONTROLADO | ErrorCalculo: Procesamiento rechazado; la reserva sigue confirmada.
+15 Procesamiento con impuesto y descuento | OK | 107100.00
+16 Cancelar procesada | ERROR CONTROLADO | OperacionNoPermitida: No se puede cancelar una reserva terminada.
+17 Cliente inexistente | ERROR CONTROLADO | DatosInvalidos: No existe el identificador NO.
+18 Duración fraccionaria incorrecta | ERROR CONTROLADO | DatosInvalidos: Equipo: se requieren de 1 a 30 días enteros.
+19 Reserva equipo | OK | Reserva R5: cliente C1, servicio E1, PENDIENTE
+20 Confirmar equipo | OK | None
+21 Cancelar equipo | OK | None
+22 Reserva asesoría | OK | Reserva R6: cliente C1, servicio A1, PENDIENTE
+23 Confirmar asesoría | OK | None
+24 Procesar asesoría | OK | 120000.00
+25 Parámetro faltante en cálculo | ERROR CONTROLADO | TypeError: Servicio.calcular_costo() missing 1 required positional argument: 'duracion'
+26 Continuidad: cálculo base | OK | 100000.00
+
+Verificación: 26/26 resultados esperados.

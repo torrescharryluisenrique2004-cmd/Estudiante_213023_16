@@ -1,0 +1,29 @@
+
+1 Cliente  2 Servicio  3 Reserva  4 Confirmar  5 Procesar  6 Cancelar  7 Listar  0 Salir
+Opción: ERROR CONTROLADO ValueError: Opción inválida.
+
+1 Cliente  2 Servicio  3 Reserva  4 Confirmar  5 Procesar  6 Cancelar  7 Listar  0 Salir
+Opción: ID: Nombre: Correo: Teléfono: OK Cliente C1: Ana Pérez
+
+1 Cliente  2 Servicio  3 Reserva  4 Confirmar  5 Procesar  6 Cancelar  7 Listar  0 Salir
+Opción: Tipo (sala/equipo/asesoria): ID: Nombre: Tarifa COP: Capacidad / tipo de equipo / especialidad: OK Sala S1: Sala A, 10 personas
+
+1 Cliente  2 Servicio  3 Reserva  4 Confirmar  5 Procesar  6 Cancelar  7 Listar  0 Salir
+Opción: ID: ID cliente: ID servicio: Duración: OK Reserva R1: cliente C1, servicio S1, PENDIENTE
+
+1 Cliente  2 Servicio  3 Reserva  4 Confirmar  5 Procesar  6 Cancelar  7 Listar  0 Salir
+Opción: ID reserva: OK None
+
+1 Cliente  2 Servicio  3 Reserva  4 Confirmar  5 Procesar  6 Cancelar  7 Listar  0 Salir
+Opción: ID reserva: Impuesto (0 a 1): Descuento (0 a 1): OK 107100.00
+
+1 Cliente  2 Servicio  3 Reserva  4 Confirmar  5 Procesar  6 Cancelar  7 Listar  0 Salir
+Opción: ID reserva: ERROR CONTROLADO OperacionNoPermitida: No se puede cancelar una reserva terminada.
+
+1 Cliente  2 Servicio  3 Reserva  4 Confirmar  5 Procesar  6 Cancelar  7 Listar  0 Salir
+Opción: OK Cliente C1: Ana Pérez
+Sala S1: Sala A, 10 personas
+Reserva R1: cliente C1, servicio S1, PROCESADA
+
+1 Cliente  2 Servicio  3 Reserva  4 Confirmar  5 Procesar  6 Cancelar  7 Listar  0 Salir
+Opción: 

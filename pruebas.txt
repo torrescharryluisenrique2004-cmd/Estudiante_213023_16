@@ -1,0 +1,23 @@
+test_abstraccion (test_sistema.Pruebas.test_abstraccion) ... ok
+test_actualizacion_atomica (test_sistema.Pruebas.test_actualizacion_atomica) ... ok
+test_conflicto_recurso (test_sistema.Pruebas.test_conflicto_recurso) ... ok
+test_desborde (test_sistema.Pruebas.test_desborde) ... ok
+test_deshabilitado (test_sistema.Pruebas.test_deshabilitado) ... ok
+test_duplicados (test_sistema.Pruebas.test_duplicados) ... ok
+test_encapsulacion (test_sistema.Pruebas.test_encapsulacion) ... ok
+test_fallo_log (test_sistema.Pruebas.test_fallo_log) ... ok
+test_limites (test_sistema.Pruebas.test_limites) ... ok
+test_logs_y_continuidad (test_sistema.Pruebas.test_logs_y_continuidad) ... ok
+test_numeros_invalidos (test_sistema.Pruebas.test_numeros_invalidos) ... ok
+test_polimorfismo (test_sistema.Pruebas.test_polimorfismo) ... ok
+test_porcentajes_invalidos (test_sistema.Pruebas.test_porcentajes_invalidos) ... ok
+test_procesamiento_atomico_encadenado (test_sistema.Pruebas.test_procesamiento_atomico_encadenado) ... ok
+test_referencia_inexistente (test_sistema.Pruebas.test_referencia_inexistente) ... ok
+test_simulacion_26 (test_sistema.Pruebas.test_simulacion_26) ... ok
+test_sobrecarga (test_sistema.Pruebas.test_sobrecarga) ... ok
+test_transiciones (test_sistema.Pruebas.test_transiciones) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.012s
+
+OK

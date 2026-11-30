@@ -1,0 +1,8 @@
+Python 3.13.5
+0 errors, 0 warnings, 0 informations
+All checks passed!
+Verificación: 26/26 resultados esperados.
+----------------------------------------------------------------------
+Ran 18 tests in 0.012s
+
+OK
